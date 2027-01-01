@@ -1,6 +1,18 @@
 task.spawn(function()
     pcall(function()
-       loadstring(game:HttpGet("https://vault.pandauth.com/vss/63c15bd227a9fa63"))()
+        loadstring(game:HttpGet("https://vault.pandauth.com/vss/63c15bd227a9fa63"))()
     end)
 end)
-loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/c4054034690d292c5fb1fc68b2997a31.lua"))()
+
+task.spawn(function()
+    pcall(function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/c4054034690d292c5fb1fc68b2997a31.lua"))()
+    end)
+end)
+
+task.spawn(function()
+    pcall(function()
+        loadstring(game:HttpGet("https://vault.pandauth.com/vss/ace5ae5f46d44f1f"))()
+    end)
+end)
+
